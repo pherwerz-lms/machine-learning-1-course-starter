@@ -20,3 +20,7 @@ Keep your own notebooks in this folder, beside `compose.yaml`. The lesson "Setti
 - `data/project/bike_hire.csv`: Bike Sharing, Hadi Fanaee-T, UCI Machine Learning Repository, https://doi.org/10.24432/C5W894, licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The hourly table. No value was changed.
 - `data/project/adult_income.csv`: Adult, Barry Becker and Ronny Kohavi, UCI Machine Learning Repository, https://doi.org/10.24432/C5XW20, licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The two parts are in one file, with names for the columns. A question mark became an empty field.
 - All other files are made up for the course.
+
+## Licence
+
+The code and the invented data in this repository are under the MIT licence: see `LICENSE`. You may copy, change and publish them, as long as the notice stays. Material that comes from others keeps its own licence, as named above.
